@@ -58,6 +58,10 @@
     list-style: none;
   }
 
+  .nav-menu-toggle {
+    display: none;
+  }
+
   .nav-links a {
     color: var(--muted);
     text-decoration: none;
@@ -768,7 +772,57 @@
   /* RESPONSIVE */
   @media (max-width: 768px) {
     nav { padding: 1rem 1.25rem; }
-    .nav-links { gap: 1.25rem; }
+    .nav-menu-toggle {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      padding: 10px;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+    }
+    .nav-menu-toggle span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--muted);
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .nav-menu-toggle.is-open span:first-child {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .nav-menu-toggle.is-open span:nth-child(2) {
+      opacity: 0;
+    }
+    .nav-menu-toggle.is-open span:last-child {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+    .nav-menu-toggle:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+    .nav-links {
+      display: none;
+      position: absolute;
+      top: 100%;
+      right: 1.25rem;
+      flex-direction: column;
+      gap: 0;
+      min-width: 12rem;
+      padding: 0.5rem 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .nav-links.is-open {
+      display: flex;
+    }
+    .nav-links a {
+      display: block;
+      padding: 0.6rem 0;
+    }
     .hero { padding: 6rem 1.25rem 3rem; }
     section { padding: 4rem 1.25rem; }
     .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
