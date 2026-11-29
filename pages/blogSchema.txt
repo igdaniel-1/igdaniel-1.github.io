@@ -1,0 +1,19 @@
+blank blog schema for quick access
+
+Example:
+{
+    "blog-post-title":"string",
+    "blog-post-author":"India Grace Daniel",
+    "blog-post-date":"Month XX, XXXX",
+    "blog-post-content":"<p> Something something</p>"
+    "blog-post-images":"../images/---------.jpg"
+}
+
+Template:
+{
+    "blog-post-title":"",
+    "blog-post-author":"India Grace Daniel",
+    "blog-post-date":"",
+    "blog-post-content":""
+    "blog-post-images":""
+}
