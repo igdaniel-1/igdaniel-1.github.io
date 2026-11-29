@@ -8,18 +8,25 @@
         "blog-post-images":"../images/hackNY_teamphoto.jpg"
     },
     {
-        "blog-post-title":"Columbia University DSI Article Feature on HackNY, The Transformative Potential of 'Tech Bono'",
+        "blog-post-title":"TM:RW Studio Brand Launch with Shaquille O'Neal",
         "blog-post-author":"India Grace Daniel",
-        "blog-post-date":"Oct 9, 2026",
-        "blog-post-content":"<p>Thank you Lili for your coverage of our work at the <b>hackNY.org Public Interest Lab</b> this summer.</p><p>Lizbeth Cortes-Gutierrez's feature The Transformative Potential of 'Tech Bono' for <b>The Data Science Institute at Columbia University</b> explores how the Public Interest Lab partnered technologists with New York nonprofits to explore pro-bono work in the tech community.</p><p>Check out her amazing article https://lnkd.in/eKtBUPfe here! (and keep an eye out for my brief feature!)</p>",
-        "blog-post-images":"../images/hackNY_teamphoto.jpg"
+        "blog-post-date":"Oct 7, 2026",
+        "blog-post-content":"<p>Last night I visited the coolest tech store to ever exist!</p><p><b>tm:rw</b> hosted techies and creators alike for their multi-studio launch event partnering with <b>Mr Shaquille O'Neal</b> and <b>TikTok Shop</b>. </p><p>I had the privilege of meeting the team at <b>TDM</b>. and seeing their amazing new convertible speaker headphones. Watch this amazing demo <a href=`https://lnkd.in/p/eacPUg_N`>here</a>!</p><p>Huge thanks to <b>Nathalie Bernce</b> and the entire tm:rw team for showcasing the frontier of technology in such an engaging technical forum. In person events are so important in this new age (and the charcuterie doesn’t hurt!) </p><p>Thank you again to tm:rw and to everyone involved. I’m already using these headphones as I write this post!</p>",
+        "blog-post-images":"../images/tmrw_headphone_team.jpg"
     },
     {
-        "blog-post-title":"Columbia University DSI Article Feature on HackNY, The Transformative Potential of 'Tech Bono'",
+        "blog-post-title":"Pulse Foundry x ABI Frameworks Healthcare Data Hackthon",
         "blog-post-author":"India Grace Daniel",
-        "blog-post-date":"Oct 9, 2026",
-        "blog-post-content":"<p>Thank you Lili for your coverage of our work at the <b>hackNY.org Public Interest Lab</b> this summer.</p><p>Lizbeth Cortes-Gutierrez's feature The Transformative Potential of 'Tech Bono' for <b>The Data Science Institute at Columbia University</b> explores how the Public Interest Lab partnered technologists with New York nonprofits to explore pro-bono work in the tech community.</p><p>Check out her amazing article https://lnkd.in/eKtBUPfe here! (and keep an eye out for my brief feature!)</p>",
-        "blog-post-images":"../images/hackNY_teamphoto.jpg"
+        "blog-post-date":"June 28, 2026",
+        "blog-post-content":"<p>The Pulse Foundry x ABI Frameworks Healthcare Data Hackthon brought together over 100 builders and software engineers to solve the problem of healthcare approval backlogs.</p><p>ABI Frameworks is live in production on PointClickCare across skilled nursing facilities, structuring complete patient profiles from electronic health records and delivering them to the vendors who depend on that data for care delivery, eligibility determination, and missed-billable detection. We put that messy, high-stakes challenge directly in front of our builders fragmented patient data, eligibility logic, record deduplication, and the billable events that fall through the cracks today.</p><p></p><p>Working on this project was an invaluable experience. This was my first time leading a dual language Chinese-English team in an integrated AI envoroment. </p><p>We built our Python ETL pipeline in Codex to process patient information sourced from a PointClickCare API. We then wired up a React interface leveraging Claude Code to quickly scaffold the project, freeing valuable hackthon time to polish our final UI.</p><p>Check out the Pulse Foundry's Mitchell Itkin's coverage of the event <a href=`https://lnkd.in/p/gwhmDPTb`>here</a>! (look out for me in the left corner!!)</p>",
+        "blog-post-images":"../images/pulseFoundry_groupphoto.jpg"
+    },
+    {
+        "blog-post-title":"Summer 2026 in NYC as a Techie",
+        "blog-post-author":"India Grace Daniel",
+        "blog-post-date":"June 28, 2026",
+        "blog-post-content":"<p>One of my favorite parts of this summer was getting more involved in New York’s tech community and finding amazing builders to collaborate with.</p><p>Through my fellowship with hackNY.org Public Interest Lab, I learned about DeveloperWeek New York and AI DevSummit. I reached out through the event contacts hackNY shared, secured an academic pass, and spent time meeting people working on emergent challenges in the AI sphere.</p><p>Later that month, I joined the Pulse Foundry AI × Abi Frameworks healthcare hackathon as the project manager for a team of six.</p><p>I coordinated our front-end and back-end teams while also taking hands-on responsibility for the user interface and integrating the two sides of the application. Our back-end team used Codex to help develop a Python ETL pipeline, while our front-end team used Claude to help build a React UI.</p><p>It was an opportunity to work across the whole project: organizing the team, building alongside them, and connecting the data-processing work to the interface people would actually use.</p><p>That combination is what excites me: meeting people with different strengths, finding a shared problem, and getting to work together.</p><p>Thank you to Mitchell Itkin, Dongjoo Lee, and the entire Pulse Foundry team for bringing us together around a real healthcare challenge, and to my hackathon teammates for everything you brought to the build.</p><p>And thank you to hackNY’s Public Interest Lab for a summer that gave me community, connections, and so many reasons to keep building.</p>",
+        "blog-post-images":"../images/AIDevConference_groupphoto.jpg"
     }
 ]
 
