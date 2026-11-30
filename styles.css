@@ -861,6 +861,14 @@
 /* BLOG */
 
 #blog-header{
+  padding: 7rem 3rem 0rem 2.5rem;
+}
+
+#blog-posts-fullsection{
+  padding: 5rem 5rem 0rem 5rem;
+}
+
+#blog-header{
   margin-bottom: 20px;
 }
 .blog-post-title{
@@ -868,8 +876,25 @@
   text-decoration: wavy;
   font-size:180%;
 }
+.blog-post-title i{
+  font-style:italic
+}
+
 .blog-post-summary{
   cursor: pointer;
+  list-style: none;
+}
+.blog-post-summary::marker{
+  content: "";
+}
+.blog-post-summary::before{
+  content: "";
+  display: inline-block;
+  width: 3.4rem;
+  height: 3.4rem;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  background: url("images/cream-flower.png") center / contain no-repeat;
 }
 .blog-post-summary:focus-visible{
   outline: 2px solid var(--accent);
@@ -896,6 +921,8 @@
 .blog-post-content a{
   color:#ffbd2e
 }
+
+
 .beg-of-post-img{
   width: 20%;
   justify-self: baseline;

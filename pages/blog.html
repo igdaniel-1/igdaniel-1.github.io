@@ -35,7 +35,7 @@
         </p>
     <!-- </div> -->
 </section>
-<section>
+<section id="blog-posts-fullsection">
     <div id="blog-posts-section">
 
         <!-- for each -->
@@ -68,7 +68,7 @@ async function loadBlogPosts() {
 
             const title = document.createElement("span");
             title.className = "blog-post-title";
-            title.textContent = post["blog-post-title"] || "";
+            title.innerHTML = post["blog-post-title"] || "";
 
             const date = document.createElement("span");
             date.className = "blog-post-date";
