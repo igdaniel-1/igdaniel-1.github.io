@@ -884,9 +884,6 @@
   cursor: pointer;
   list-style: none;
 }
-.blog-post-summary::marker{
-  content: "";
-}
 .blog-post-summary::before{
   content: "";
   display: inline-block;
@@ -894,10 +891,15 @@
   height: 3.4rem;
   margin-right: 0.4rem;
   vertical-align: middle;
+  background: url("images/magnolia-closed.png") center / contain no-repeat;
+}
+.individual-blog-post[open] .blog-post-summary::before{
   background: url("images/cream-flower.png") center / contain no-repeat;
 }
-.blog-post-summary:focus-visible{
-  outline: 2px solid var(--accent);
+.individual-blog-post[open]{
+  color:#ffde97;
+  /* outline: 2px solid #ffbd2e; */
+  border-radius: 10px;
   outline-offset: 4px;
 }
 .blog-post-date{
