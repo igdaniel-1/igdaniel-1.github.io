@@ -1,6 +1,13 @@
 
 [
     {
+        "blog-post-title":"My Summer as a Fellow of the hackNY Public Interest Lab",
+        "blog-post-author":"India Grace Daniel",
+        "blog-post-date":"Oct 22, 2026",
+        "blog-post-content":"<p>This summer, our hackNY.org Public Interest Lab team helped Prospect Heights Community Farm in Brooklyn move from managing all their client information in a Google Sheet to a full-functioning web application that is now in production and being used by the team.</p><p>We built a React front-end connected to a PocketBase back-end, with an admin interface supporting:<ul><li>Bulk user-data uploads through CSV files.</li><li>A plain-text input option for entering information.</li><li>Updating and removing client records.</li><li>Managing farm equipment information.</li></ul></p></p><p>The design centered on expediting how information enters the system and easing how administrators maintain it afterward. Bulk uploads facilitated the transfer of legacy data as well as providing a faster platform to update group information, while the admin view supported ongoing changes to client and facilities information.</p><p>Working with a nonprofit also meant paying attention to development costs. We leveraged AI tooling to reduce developmental overhead and expedite time to delivery. Donated Codex and Claude credits helped us accelerate our prototyping and testing processes. My development workflow included running and checking AI-generated work locally before pushing changes toward production.</p><p>We took the application from a successful prototype to a live deployment that we host ourselves. The PHCF team’s positive feedback—and knowing they are actively using what we built—has been the most rewarding part.</p><p>Thank you the hackNY Public Interest Lab for the collaboration, care, and feedback throughout the summer. None of this would have been possible without the Public Interest Lab and of course my team! Thank you to my amazing mentor, Chiazo A., and to my teammates, Jessica Belasoto and Jerica Huang, for your constant encouragement, humor, and technical razzle-dazzle.</p>",
+        "blog-post-images":["../images/hackNYspeechphoto.jpg","../images/hackNY_seated_teamphoto.jpg","../images/hackNY_fullgroupphoto.jpg"]
+        },
+    {
         "blog-post-title":"Columbia University DSI Article Feature on HackNY, The Transformative Potential of 'Tech Bono'",
         "blog-post-author":"India Grace Daniel",
         "blog-post-date":"Oct 9, 2026",
@@ -28,6 +35,7 @@
         "blog-post-content":"<p>One of my favorite parts of this summer was getting more involved in New York’s tech community and finding amazing builders to collaborate with.</p><p>Through my fellowship with hackNY.org Public Interest Lab, I learned about DeveloperWeek New York and AI DevSummit. I reached out through the event contacts hackNY shared, secured an academic pass, and spent time meeting people working on emergent challenges in the AI sphere.</p><p>Later that month, I joined the Pulse Foundry AI × Abi Frameworks healthcare hackathon as the project manager for a team of six.</p><p>I coordinated our front-end and back-end teams while also taking hands-on responsibility for the user interface and integrating the two sides of the application. Our back-end team used Codex to help develop a Python ETL pipeline, while our front-end team used Claude to help build a React UI.</p><p>It was an opportunity to work across the whole project: organizing the team, building alongside them, and connecting the data-processing work to the interface people would actually use.</p><p>That combination is what excites me: meeting people with different strengths, finding a shared problem, and getting to work together.</p><p>Thank you to Mitchell Itkin, Dongjoo Lee, and the entire Pulse Foundry team for bringing us together around a real healthcare challenge, and to my hackathon teammates for everything you brought to the build.</p><p>And thank you to hackNY’s Public Interest Lab for a summer that gave me community, connections, and so many reasons to keep building.</p>",
         "blog-post-images":"../images/AIDevConference_groupphoto.jpg"
     }
+    
 ]
 
 

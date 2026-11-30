@@ -40,6 +40,7 @@
 
         <!-- for each -->
          <!-- add spacer flower or some other formatting -->
+          <!-- ["images/hackNYspeechphoto.jpg","images/hackNY_seated_teamphoto.jpg","images/hackNY_fullgroupphoto.jpg"] -->
     </div>
 </section>
 
@@ -59,20 +60,24 @@ async function loadBlogPosts() {
         }
 
         const postElements = blogPosts.map((post) => {
-            const postElement = document.createElement("div");
+            const postElement = document.createElement("details");
             postElement.className = "individual-blog-post";
 
-            const title = document.createElement("div");
+            const summary = document.createElement("summary");
+            summary.className = "blog-post-summary";
+
+            const title = document.createElement("span");
             title.className = "blog-post-title";
             title.textContent = post["blog-post-title"] || "";
+
+            const date = document.createElement("span");
+            date.className = "blog-post-date";
+            date.textContent = post["blog-post-date"] || "";
+            summary.append(title, date);
 
             const author = document.createElement("div");
             author.className = "blog-post-author";
             author.textContent = post["blog-post-author"] || "";
-
-            const date = document.createElement("div");
-            date.className = "blog-post-date";
-            date.textContent = post["blog-post-date"] || "";
 
             const content = document.createElement("div");
             content.className = "blog-post-content";
@@ -91,7 +96,7 @@ async function loadBlogPosts() {
                 images.appendChild(image);
             });
 
-            postElement.append(title, author, date, content, images);
+            postElement.append(summary, author, content, images);
             return postElement;
         });
 

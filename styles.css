@@ -864,8 +864,20 @@
   margin-bottom: 20px;
 }
 .blog-post-title{
+  display: block;
   text-decoration: wavy;
   font-size:180%;
+}
+.blog-post-summary{
+  cursor: pointer;
+}
+.blog-post-summary:focus-visible{
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+.blog-post-date{
+  display: block;
+  font-size: 0.875rem;
 }
 .individual-blog-post img{
   width: 100%;
