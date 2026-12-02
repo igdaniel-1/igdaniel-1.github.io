@@ -199,6 +199,16 @@
     background-color:#0072b1;
   }
 
+  #repo_link{
+    color: white;
+  }
+ 
+ 
+  #repo_link:hover{
+    color: #ffbd2e;
+  }
+ 
+
   .hero-scroll {
     position: absolute;
     bottom: 2.5rem;
