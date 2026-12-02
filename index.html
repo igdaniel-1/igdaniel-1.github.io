@@ -31,7 +31,6 @@
 
 
 <header class="video-header" id="top">
-  <!-- <div class="video-header" id="top"> -->
   <div class="video-header-inner">
     <h1 class="video-header-title">India Grace Daniel</h1>
     <p class="video-header-sub">Software Engineer</p>
@@ -43,11 +42,6 @@
           <span class="play-icon">▶</span>
         </button>
       </div>
-      <!-- <iframe
-        src="https://drive.google.com/file/d/1rAt8noJlOjkZhd_CKiujaat4O3Tz4XtV/preview"
-        title="ASL Translation video"
-        allow="fullscreen"
-        allowfullscreen></iframe> -->
     </div>
 
     <p class="video-header-fallback">
@@ -71,30 +65,6 @@
 </header>
 <div class="divider"></div>
 
-<!-- HERO
-<section class="hero" style="max-width:100%; padding-top:8rem;">
-  <div class="hero-grid-bg"></div>
-  <div class="hero-content">
-    <div class="hero-eyebrow">Full-Stack Developer</div>
-    <h1 class="hero-name">
-      Building things
-      <span class="highlight">that work.</span>
-    </h1>
-    <p class="hero-tagline">
-      I design and build distributed systems, networked applications, and clean interfaces — end to end.
-    </p>
-    <div class="hero-ctas">
-      <a href="#projects" class="btn btn-primary">See my work ↓</a>
-      <a href="https://github.com/igdaniel-1" target="_blank" rel="noopener" class="btn btn-outline">GitHub ↗</a>
-    </div>
-  </div>
-  <div class="hero-scroll">
-    <div class="scroll-line"></div>
-    scroll
-  </div>
-</section>
-<div class="divider"></div> -->
-
 <!-- ABOUT -->
 <section id="about">
   <div class="section-label">About me</div>
@@ -115,18 +85,9 @@
         </div>
  
       </div>
-      <!-- <div class="stat-card">
-        <div class="stat-number" id="follower-count">—</div>
-        <div class="stat-label">Followers</div>
-      </div> -->
     </div>
   </div>
 </section>
-
-<!-- <div class="divider"></div> -->
-
-
-
 
 
 
@@ -283,10 +244,8 @@
 <!-- CONTACT -->
 <section id="contact">
 <div class="contact-inner">
-  <!-- <div class="section-label" style="justify-content:center; margin-bottom:1rem;">Get in touch</div> -->
   <h2 id="workTogether">Found a typo ?</h2>
   <p>or just want to keep this convo going ...</p>
-  <!-- <p>let's keep this convo going </p> -->
   <div class="contact-links">
     <a href="mailto:igracedaniel@gmail.com" id="emailButton" class="btn btn-outline">email me!</a>
     <a href="https://github.com/igdaniel-1" target="_blank" rel="noopener" class="btn btn-primary">GitHub ↗</a>
@@ -329,7 +288,6 @@ async function fetchGitHub() {
     const repos = await reposRes.json();
 
     document.getElementById('repo-count').textContent = user.public_repos ?? '—';
-    // document.getElementById('follower-count').textContent = user.followers ?? '—';
 
     renderProjects(repos);
   } catch (e) {
