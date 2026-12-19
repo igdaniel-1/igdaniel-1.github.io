@@ -91,6 +91,38 @@
             The translation cycle is completed as the resultant sign is then displayed to the user. </p>
         <a href="https://github.com/igdaniel-1/ASL_Translate_Swift" target="_blank" rel="noopener" class="btn btn-outline" style="margin-top:0.5rem;">View GitHub Repository ↗</a>
       </div>
+      <div class="about-text">
+        <h2 class="section-title">Now, if you want to hear the full story...</h2>
+          <p>ASL Translate is a project that began with a game of rock, paper, scissors. 
+</p><p>
+I was teaching Machine Learning classes in Python to high school students when my colleague taught me how to use TensorFlow for image classification. The initial example we worked through together was classifying 3 different images of hands into rock, paper, or scissors. As we built out the app, I had a thought. If we can use this image classifier to define these hand positions using Machine Learning, what's keeping someone from doing that with sign language?
+</p><p>
+As it turns out, so many things.
+</p><p>
+Sign language is not a 2-Dimensional language. It's actually a 4-Dimensional language because it exists across space and time (much like the Tardis.) Signs can feature overlapping fingers or hands that obscure each other from camera capture. A related work tried building a silhouette-based sign language image classification model and had lower accuracy distinguishing hand signs with similar shapes and overlapping fingers. Signs such as M and N, that feature fist-like handshapes, become obscured by the input because of their similar silhouettes.
+</p><p>
+So I thought I needed to develop a 3D rig to capture the hand input (I didn't know about the 4D stuff at this point.)
+</p><p>
+I approached my interactive computing professor at NYU about the 3D input conundrum and he lent me his UltraLeap camera. Although after years of trying to give it back, lent has become gave. I used the Leap's 3 infrared cameras to triangulate hand bone positions. I then mapped that point cloud data to the different names of the signs the hand was in the shape of. 
+	This process was tedious to say the least. Each bone of each sign had to be classified as being part of that certain pose. If your hands were bigger than mine, that measured distance would be different than that of the stored point cloud representation, so it wouldn't mark your hand as being in the right shape because it was too big. The incorrectness plus the tediousness both forced me to switch mediums.
+</p><p>
+Months went by and I stumbled into Apple Vision. Vision had an API for image classification of human body poses. More specifically, they had built hand pose classification into the API. Perfect! I took the JS app I wrote for the UltraLeap web-app and tried translating it to mobile using Flutter. Did not work.
+</p><p> 
+When I tried launching the JavaScript app on my iPhone I was immediately hit with one million untrusted developer warnings. I traced back the issue to not allowing camera permissions to JS apps on a phone. Apple is worried about malware recording people and therefore only gives camera permissions to Swift applications. 
+</p><p> 
+So I rewrote the app in Swift. This takes us almost to where I'm at today.
+</p><p> 
+So far, the Swift app for iOS works great for fingerspelling (signing the ASL alphabet), but it can't translate words. I started connecting with some entrepreneurial organizations in NYC and DC who have encouraged me to revisit this project as a potential start-up concept. In order to be a product and not just a tech toy, this needs to fill an actual need and translate full conversations.
+</p><p> 
+Here is where we get into the 4D of it all.
+</p><p> 
+As I work on developing the business pitch of this product, I've been cold emailing dozens of ASL/deaf/hard-of-hearing organizations across the country. I had a delightful conversation with a professional ASL interpreter for live events. He taught me that ASL requires 4D translation. Hand signs often incorporate movement. That movement involves a hand moving about a 3D plane. As it moves, you must keep track of the trajectory of the movement. Keeping track of an object's place in time makes this into a 4D project — pretty cool!
+</p><p> 
+As I work on developing this next phase of the project, I'm wrestling with my next medium of development. These Vision hand pose files aren't the smallest file format — and that's just for the still signs. I'm going to need a way to translate point cloud knowledge into just numbers or text and compress the files for some kind of external storage. My idea is to compress them and run the point cloud comparison through Python to leverage the language's efficiency, then pass the translation back to the app with some API I hopefully don't have to build from scratch. Here's to the open source community.
+</p><p> 
+Keep an eye on the space for more. Wish me luck! Or give me money!</p>
+        <a href="https://github.com/igdaniel-1/ASL_Translate_Swift" target="_blank" rel="noopener" class="btn btn-outline" style="margin-top:0.5rem;">View GitHub Repository ↗</a>
+      </div>
     </div>
   </section>
 
