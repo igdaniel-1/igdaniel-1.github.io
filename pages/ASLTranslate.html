@@ -104,7 +104,7 @@ Sign language is not a 2-Dimensional language. It's actually a 4-Dimensional lan
 So I thought I needed to develop a 3D rig to capture the hand input (I didn't know about the 4D stuff at this point.)
 </p><p>
 I approached my interactive computing professor at NYU about the 3D input conundrum and he lent me his UltraLeap camera. Although after years of trying to give it back, lent has become gave. I used the Leap's 3 infrared cameras to triangulate hand bone positions. I then mapped that point cloud data to the different names of the signs the hand was in the shape of. 
-	This process was tedious to say the least. Each bone of each sign had to be classified as being part of that certain pose. If your hands were bigger than mine, that measured distance would be different than that of the stored point cloud representation, so it wouldn't mark your hand as being in the right shape because it was too big. The incorrectness plus the tediousness both forced me to switch mediums.
+</p><p>This process was tedious to say the least. Each bone of each sign had to be classified as being part of that certain pose. If your hands were bigger than mine, that measured distance would be different than that of the stored point cloud representation, so it wouldn't mark your hand as being in the right shape because it was too big. The incorrectness plus the tediousness both forced me to switch mediums.
 </p><p>
 Months went by and I stumbled into Apple Vision. Vision had an API for image classification of human body poses. More specifically, they had built hand pose classification into the API. Perfect! I took the JS app I wrote for the UltraLeap web-app and tried translating it to mobile using Flutter. Did not work.
 </p><p> 
