@@ -83,12 +83,12 @@
     <div class="about-grid">
       <div class="about-text">
         <h2 class="section-title">Thanks for checking out my translator!</h2>
-          <p>The focus of this project is the design of an iOS Application that translates American Sign Language (ASL) hand signs into English text. 
-            This is a relevant research field as there is no existing, publicly-available
-            technology that translates ASL to English. With this app, deaf or hard-of-hearing people who communicate using ASL will be able to 
-            communicate with non-ASL-speakers. This is facilitated using an interface which detects ASL signs using the user's camera. This translation is 
-            performed by a Hand Classification Machine Learning Model which maps detected hands to a prediction of their intended sign. 
-            The translation cycle is completed as the resultant sign is then displayed to the user. </p>
+          <p><b>What is it?</b>
+          </p><p>ASL Translate is a Machine Learning-powered iOS application to translate the American Sign Language. I've been ideating and developing this platform since the summer of 2021 when I first came up with the concept of a machine learning image classification pipeline designed for fingerspelling. For more information on my developmental process, see my blog post on the origins of ASL Translate ( LINK ).
+          </p><p><b>How does it work?</b>
+          </p><p>With the help of volunteers, I created a database of 3D hand scans. These hands represent different ASL hand signs. I built a custom ML model that interprets these hand scans as point cloud data, creating a map of the skeleton. These maps are used as entries in a sign language dictionary. These are the references the model is trained on for the future comparison portion of the translation pipeline.
+          </p><p>During translation, ASL Translate uses the LiDAR built into your iPhone's camera to capture the position of your hand. It interprets the hand as a point cloud of bone positions. Then my app compares that point cloud to all the ones stored in the sign language dictionary AKA my custom model. Is it finds a match, it returns the sign it thinks is being performed alongside a score of how confident the model is in assigning the translation. 
+          </p><p>Please try it out! Check the description for download instructions. Thank you!  </p>
         <a href="https://github.com/igdaniel-1/ASL_Translate_Swift" target="_blank" rel="noopener" class="btn btn-outline" style="margin-top:0.5rem;">View GitHub Repository ↗</a>
       </div>
       <div class="about-text">
