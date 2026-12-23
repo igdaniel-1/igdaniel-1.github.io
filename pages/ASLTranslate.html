@@ -85,7 +85,7 @@
       <div class="about-text">
         <h2 class="section-title">Thanks for checking out my translator!</h2>
           <p><b>What is it?</b>
-          </p><p>ASL Translate is a Machine Learning-powered iOS application to translate the American Sign Language. I've been ideating and developing this platform since the summer of 2021 when I first came up with the concept of a machine learning image classification pipeline designed for fingerspelling. For more information on my developmental process, see my blog post on the origins of ASL Translate ( LINK ).
+          </p><p>ASL Translate is a Machine Learning-powered iOS application to translate the American Sign Language. I've been ideating and developing this platform since the summer of 2021 when I first came up with the concept of a machine learning image classification pipeline designed for fingerspelling. For more information on my developmental process, see my blog post on the origins of <a href='../pages/blog.html'>ASL Translate</a>.
           </p><p><b>How does it work?</b>
           </p><p>With the help of volunteers, I created a database of 3D hand scans. These hands represent different ASL hand signs. I built a custom ML model that interprets these hand scans as point cloud data, creating a map of the skeleton. These maps are used as entries in a sign language dictionary. These are the references the model is trained on for the future comparison portion of the translation pipeline.
           </p><p>During translation, ASL Translate uses the LiDAR built into your iPhone's camera to capture the position of your hand. It interprets the hand as a point cloud of bone positions. Then my app compares that point cloud to all the ones stored in the sign language dictionary AKA my custom model. Is it finds a match, it returns the sign it thinks is being performed alongside a score of how confident the model is in assigning the translation. 
@@ -96,11 +96,15 @@
         <h2 class="section-title">Now, if you want to hear the full story...</h2>
           <p>ASL Translate is a project that began with a game of rock, paper, scissors. 
 </p><p>
-I was teaching Machine Learning classes in Python to high school students when my colleague taught me how to use TensorFlow for image classification. The initial example we worked through together was classifying 3 different images of hands into rock, paper, or scissors. As we built out the app, I had a thought. If we can use this image classifier to define these hand positions using Machine Learning, what's keeping someone from doing that with sign language?
+I was teaching Machine Learning classes in Python to high school students when my colleague taught me how to use TensorFlow for image classification. The initial example we worked through together was classifying 3 different images of hands into rock, paper, or scissors. 
+</p><p>
+  As we built out the app, I had a thought. If we can use this image classifier to define these hand positions using Machine Learning, what's keeping someone from doing that with sign language?
 </p><p>
 As it turns out, so many things.
 </p><p>
-Sign language is not a 2-Dimensional language. It's actually a 4-Dimensional language because it exists across space and time (much like the Tardis.) Signs can feature overlapping fingers or hands that obscure each other from camera capture. A related work tried building a silhouette-based sign language image classification model and had lower accuracy distinguishing hand signs with similar shapes and overlapping fingers. Signs such as M and N, that feature fist-like handshapes, become obscured by the input because of their similar silhouettes.
+Sign language is not a 2-Dimensional language. It's actually a 4-Dimensional language because it exists across space and time (much like the Tardis.) Signs can feature overlapping fingers or hands that obscure each other from camera capture. 
+</p><p>
+  A related work tried building a silhouette-based sign language image classification model and had lower accuracy distinguishing hand signs with similar shapes and overlapping fingers. Signs such as M and N, that feature fist-like handshapes, become obscured by the input because of their similar silhouettes.
 </p><p>
 So I thought I needed to develop a 3D rig to capture the hand input (I didn't know about the 4D stuff at this point.)
 </p><p>
